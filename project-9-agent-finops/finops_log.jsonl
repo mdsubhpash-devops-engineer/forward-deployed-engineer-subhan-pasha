@@ -1,0 +1,6 @@
+{"time": "2026-11-29T09:18:17.523448", "user": "subhan", "agent": "support-agent", "model": "gpt-4o", "input_tokens": 1200, "output_tokens": 800, "total_tokens": 2000, "cost_inr": 1.504}
+{"time": "2026-11-29T09:18:17.524457", "user": "rahul", "agent": "code-agent", "model": "gpt-4o", "input_tokens": 5000, "output_tokens": 3000, "total_tokens": 8000, "cost_inr": 5.85}
+{"time": "2026-11-29T09:18:17.524457", "user": "subhan", "agent": "support-agent", "model": "gpt-4o-mini", "input_tokens": 2000, "output_tokens": 1000, "total_tokens": 3000, "cost_inr": 0.074}
+{"time": "2026-11-29T09:18:17.525443", "user": "priya", "agent": "research-agent", "model": "claude-3-sonnet", "input_tokens": 8000, "output_tokens": 2000, "total_tokens": 10000, "cost_inr": 4.5}
+{"time": "2026-11-29T09:18:17.525443", "user": "rahul", "agent": "code-agent", "model": "gpt-4o", "input_tokens": 6000, "output_tokens": 4000, "total_tokens": 10000, "cost_inr": 7.52}
+{"time": "2026-11-29T09:18:17.525443", "user": "subhan", "agent": "support-agent", "model": "llama-3-local", "input_tokens": 5000, "output_tokens": 5000, "total_tokens": 10000, "cost_inr": 0.0}
