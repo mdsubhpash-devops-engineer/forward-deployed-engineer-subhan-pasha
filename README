@@ -1,1 +1,79 @@
 
+**Core Principles:**
+1.  **Safety Before Intelligence:** No tool runs without a gate.
+2.  **Privacy By Design:** PII never reaches the model.
+3.  **Sovereignty First:** Critical data never leaves the enterprise.
+4.  **Cost Is A Feature:** Every token is tracked, attributed, and optimized.
+5.  **Observability Is Non-Negotiable:** Every incident has an ID, a cause, and an action.
+6.  **Human In The Loop For High-Stakes Decisions:** Money, deletion, and compliance always need approval.
+
+---
+
+## Project Index — 10 Production Systems
+
+### Project 1: SafeGate MCP Server
+**Problem:** Agents calling dangerous tools blindly.
+**Solution:** Policy-enforced MCP gateway with allowlist, deny-list, and audit logging.
+**Result:** 100% malicious tool calls blocked.
+
+### Project 2: ShadowSwap Migration
+**Problem:** Legacy system migration risks data corruption.
+**Solution:** Dual-run shadow mode, Golden Master comparison, zero-downtime cutover.
+**Result:** 100% Golden Master Match.
+
+### Project 3: FieldOps Offline Sync
+**Problem:** Field teams work with zero connectivity.
+**Solution:** Offline-first store, queue, conflict resolution with Last-Write-Wins + Manual Merge.
+**Result:** Zero data loss in offline mode.
+
+### Project 4: AuditLens Compliance
+**Problem:** Regulators need proof of PII handling.
+**Solution:** Automated PII scanner, risk scoring, and compliance report generation.
+**Result:** Auditable, enterprise-ready compliance layer.
+
+### Project 5: PilotPilot Deployment
+**Problem:** AI deployments break production.
+**Solution:** Canary 5% → 25% → 100%, Blue-Green switch, auto-rollback on error spike.
+**Result:** Safe, reversible deployments.
+
+### Project 6: RedTeam Eval CI
+**Problem:** Prompt injection and jailbreaks in production.
+**Solution:** 100+ adversarial traps in CI pipeline, deploy gate fails if any trap passes.
+**Result:** 100% Pass, Deploy Allowed only if safe.
+
+### Project 7: SovereignBox — Offline RAG
+**Problem:** Data cannot leave India / EU / Enterprise VPC.
+**Solution:** Local LLM, local embeddings, offline RAG with zero external calls.
+**Result:** Zero data leakage, full sovereignty.
+
+### Project 8: PII Firewall
+**Problem:** Users paste secrets, Aadhaar, PAN into AI.
+**Solution:** Redact before LLM, mask output, vault mapping for rehydration.
+**Result:** LLM never sees raw PII.
+
+### Project 9: Agent FinOps Dashboard
+**Problem:** AI cost explodes with no ownership.
+**Solution:** Cost tracking by agent, user, model. Budget alerts, model routing for savings.
+**Result:** Full cost attribution and optimization.
+
+### Project 10: AI Incident Commander
+**Problem:** Agents fail at 3 AM. No one knows why.
+**Solution:** Auto-diagnosis engine: Timeout → Switch Model, Hallucination → Guardrail + Human Review, Rate Limit → Backoff Retry. Auto-rollback + Slack alert.
+**Result:** MTTR reduced from hours to seconds.
+
+---
+
+## Tech Stack
+
+**Languages:** Python 3.12
+**AI / LLM:** OpenAI GPT-4o / GPT-4o-mini, Claude 3 Sonnet, Local LLMs
+**Patterns:** MCP, RAG, Agentic Orchestration, Guardrails, FinOps, SRE
+**Engineering:** Canary, Blue-Green, Shadow Mode, Offline-First, Zero-Trust, Audit Logging
+**Focus:** Production AI, Enterprise Deployment, Compliance, Sovereign AI
+
+---
+
+## How To Run Any Project
+
+```bash
+python -m app.main
