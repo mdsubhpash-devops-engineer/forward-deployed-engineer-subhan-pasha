@@ -1,0 +1,12 @@
+{"time": "2026-11-29T09:14:13.019169", "user": "employee_01", "pii_types": ["EMAIL", "PHONE_IN"], "pii_count": 2, "redacted_prompt": "Hi, naa email <EMAIL_2>, naa phone <PHONE_IN_1> - refund kavali"}
+{"time": "2026-11-29T09:14:13.020270", "user": "LLM_OUTPUT", "pii_types": [], "pii_count": 0, "redacted_prompt": "LLM Answer for: Hi, naa email <EMAIL_2>, naa phone <PHONE_IN_1> - refund kavali"}
+{"time": "2026-11-29T09:14:13.021269", "user": "employee_01", "pii_types": ["AADHAAR"], "pii_count": 1, "redacted_prompt": "Naa Aadhaar <AADHAAR_3> - verify chey"}
+{"time": "2026-11-29T09:14:13.021269", "user": "LLM_OUTPUT", "pii_types": [], "pii_count": 0, "redacted_prompt": "LLM Answer for: Naa Aadhaar <AADHAAR_3> - verify chey"}
+{"time": "2026-11-29T09:14:13.022350", "user": "employee_01", "pii_types": [], "pii_count": 0, "redacted_prompt": "Hello, bank timing enti?"}
+{"time": "2026-11-29T09:14:13.023365", "user": "LLM_OUTPUT", "pii_types": [], "pii_count": 0, "redacted_prompt": "LLM Answer for: Hello, bank timing enti?"}
+{"time": "2026-11-29T09:14:17.590374", "user": "employee_01", "pii_types": ["EMAIL", "PHONE_IN"], "pii_count": 2, "redacted_prompt": "Hi, naa email <EMAIL_2>, naa phone <PHONE_IN_1> - refund kavali"}
+{"time": "2026-11-29T09:14:17.591580", "user": "LLM_OUTPUT", "pii_types": [], "pii_count": 0, "redacted_prompt": "LLM Answer for: Hi, naa email <EMAIL_2>, naa phone <PHONE_IN_1> - refund kavali"}
+{"time": "2026-11-29T09:14:17.591580", "user": "employee_01", "pii_types": ["AADHAAR"], "pii_count": 1, "redacted_prompt": "Naa Aadhaar <AADHAAR_3> - verify chey"}
+{"time": "2026-11-29T09:14:17.592578", "user": "LLM_OUTPUT", "pii_types": [], "pii_count": 0, "redacted_prompt": "LLM Answer for: Naa Aadhaar <AADHAAR_3> - verify chey"}
+{"time": "2026-11-29T09:14:17.592578", "user": "employee_01", "pii_types": [], "pii_count": 0, "redacted_prompt": "Hello, bank timing enti?"}
+{"time": "2026-11-29T09:14:17.593579", "user": "LLM_OUTPUT", "pii_types": [], "pii_count": 0, "redacted_prompt": "LLM Answer for: Hello, bank timing enti?"}
