@@ -1,0 +1,32 @@
+﻿' | Set-Content app\__init__.py -Encoding UTF8
+
+# --- k3s deployment ---
+@'
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sovereignbox
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: sovereignbox
+  template:
+    metadata:
+      labels:
+        app: sovereignbox
+    spec:
+      containers:
+      - name: app
+        image: sovereignbox:latest
+        ports:
+        - containerPort: 8000
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 8000
+          initialDelaySeconds: 10
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 8000
